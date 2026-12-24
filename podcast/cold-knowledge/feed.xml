@@ -7,7 +7,7 @@
     <description>你知道嗎？世界上有些知識冷到讓人噴飯！芸芸每集帶來一個你從沒想過會想知道的冷知識，三分鐘讓你多一個嚇到朋友的話題。</description>
     <copyright>© 2026 芸芸</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Mon, 14 Sep 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:05:17 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/cold-knowledge/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>harvey36309@hotmail.com (芸芸)</managingEditor>
     <itunes:title>冷知識電波</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Education"/>
     </itunes:category>
+    <item>
+      <title>EP162 你知道嗎？有種哺乳動物會下蛋，雄性後腳還有劇毒，嗎啡都救不了</title>
+      <description>鴨子的嘴、河狸的尾巴，毛茸茸的身體還會下蛋？我跟你說，這種生物真的存在！牠就是鴨嘴獸，一個讓百年前科學家都以為是惡作劇的動物界科學怪人。</description>
+      <pubDate>Fri, 25 Dec 2026 05:05:17 +0800</pubDate>
+      <guid>1276c255054837422c6780837485f048</guid>
+      <link>https://solobuildtw.github.io/podcast/cold-knowledge/ep/162</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH2/EP162_%E4%BD%A0%E7%9F%A5%E9%81%93%E5%97%8E%EF%BC%9F%E6%9C%89%E7%A8%AE%E5%93%BA%E4%B9%B3%E5%8B%95%E7%89%A9%E6%9C%83%E4%B8%8B%E8%9B%8B%EF%BC%8C%E9%9B%84%E6%80%A7%E5%BE%8C%E8%85%B3%E9%82%84%E6%9C%89%E5%8A%87%E6%AF%92%EF%BC%8C%E5%97%8E%E5%95%A1%E9%83%BD%E6%95%91%E4%B8%8D%E4%BA%86.mp3" type="audio/mpeg" length="14197072"/>
+      <itunes:title>EP162 你知道嗎？有種哺乳動物會下蛋，雄性後腳還有劇毒，嗎啡都救不了</itunes:title>
+      <itunes:author>芸芸</itunes:author>
+      <itunes:duration>00:09:51</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>162</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>鴨子的嘴、河狸的尾巴，毛茸茸的身體還會下蛋？我跟你說，這種生物真的存在！牠就是鴨嘴獸，一個讓百年前科學家都以為是惡作劇的動物界科學怪人。</itunes:summary>
+      <itunes:subtitle>你知道嗎？有種哺乳動物會下蛋，雄性後腳還有劇毒，嗎啡都救不了</itunes:subtitle>
+      <itunes:keywords>冷知識,趣聞,知識,台灣,繁體中文</itunes:keywords>
+      <content:encoded><![CDATA[鴨子的嘴、河狸的尾巴，毛茸茸的身體還會下蛋？我跟你說，這種生物真的存在！牠就是鴨嘴獸，一個讓百年前科學家都以為是惡作劇的動物界科學怪人。]]></content:encoded>
+    </item>
     <item>
       <title>EP160 你知道嗎？夏威夷白沙灘其實是魚便便，還引發全球黑幫戰爭</title>
       <description>你知道嗎？你最嚮往的夢幻白色沙灘，竟然大部分都是魚的便便！超扯的吧！這集冷知識電波要來揭開沙子不為人知的驚人秘密，從牠們超乎想像的真實身世，到竟然會自己唱歌的魔法才藝，最後還會發現，我們生活中最不起眼</description>
