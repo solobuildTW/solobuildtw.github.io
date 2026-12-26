@@ -7,7 +7,7 @@
     <description>你知道嗎？世界上有些知識冷到讓人噴飯！芸芸每集帶來一個你從沒想過會想知道的冷知識，三分鐘讓你多一個嚇到朋友的話題。</description>
     <copyright>© 2026 芸芸</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Fri, 25 Dec 2026 05:05:17 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:05:06 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/cold-knowledge/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>harvey36309@hotmail.com (芸芸)</managingEditor>
     <itunes:title>冷知識電波</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Education"/>
     </itunes:category>
+    <item>
+      <title>EP163 你知道嗎？吃糖果假藥病竟然真的會好，這全是你的大腦在作妖</title>
+      <description>超扯的！如果醫生給你一顆假藥，你的病竟然會自己好起來？這不只是心理作用喔！這集芸芸就要來聊聊人體最神奇的「安慰劑效應」，原來我們的大腦偷偷內建了一座超強藥廠，快點進來跟我一起傻眼！</description>
+      <pubDate>Sun, 27 Dec 2026 05:05:06 +0800</pubDate>
+      <guid>ce6d826f670825170e383100b247caa1</guid>
+      <link>https://solobuildtw.github.io/podcast/cold-knowledge/ep/163</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH2/EP163_%E4%BD%A0%E7%9F%A5%E9%81%93%E5%97%8E%EF%BC%9F%E5%90%83%E7%B3%96%E6%9E%9C%E5%81%87%E8%97%A5%E7%97%85%E7%AB%9F%E7%84%B6%E7%9C%9F%E7%9A%84%E6%9C%83%E5%A5%BD%EF%BC%8C%E9%80%99%E5%85%A8%E6%98%AF%E4%BD%A0%E7%9A%84%E5%A4%A7%E8%85%A6%E5%9C%A8%E4%BD%9C%E5%A6%96.mp3" type="audio/mpeg" length="12888651"/>
+      <itunes:title>EP163 你知道嗎？吃糖果假藥病竟然真的會好，這全是你的大腦在作妖</itunes:title>
+      <itunes:author>芸芸</itunes:author>
+      <itunes:duration>00:08:56</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>163</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>超扯的！如果醫生給你一顆假藥，你的病竟然會自己好起來？這不只是心理作用喔！這集芸芸就要來聊聊人體最神奇的「安慰劑效應」，原來我們的大腦偷偷內建了一座超強藥廠，快點進來跟我一起傻眼！</itunes:summary>
+      <itunes:subtitle>你知道嗎？吃糖果假藥病竟然真的會好，這全是你的大腦在作妖</itunes:subtitle>
+      <itunes:keywords>冷知識,趣聞,知識,台灣,繁體中文</itunes:keywords>
+      <content:encoded><![CDATA[超扯的！如果醫生給你一顆假藥，你的病竟然會自己好起來？這不只是心理作用喔！這集芸芸就要來聊聊人體最神奇的「安慰劑效應」，原來我們的大腦偷偷內建了一座超強藥廠，快點進來跟我一起傻眼！]]></content:encoded>
+    </item>
     <item>
       <title>EP162 你知道嗎？有種哺乳動物會下蛋，雄性後腳還有劇毒，嗎啡都救不了</title>
       <description>鴨子的嘴、河狸的尾巴，毛茸茸的身體還會下蛋？我跟你說，這種生物真的存在！牠就是鴨嘴獸，一個讓百年前科學家都以為是惡作劇的動物界科學怪人。</description>

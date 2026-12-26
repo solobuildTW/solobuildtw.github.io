@@ -7,7 +7,7 @@
     <description>地球上有些角落你一輩子不會去，但故事精彩到值得聽完。熙熙帶你走訪冷門國家、邊境小鎮與被遺忘的文明。</description>
     <copyright>© 2026 熙熙</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Wed, 16 Sep 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:05:06 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/earth-corners/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>viviank889@gmail.com (熙熙)</managingEditor>
     <itunes:title>地球的角落</itunes:title>
@@ -31,6 +31,30 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Places &amp; Travel"/>
     </itunes:category>
+    <item>
+      <title>EP166 崔斯坦達庫尼亞，世界最遙遠的孤島家園</title>
+      <description>在南大西洋的狂風巨浪之中，有一個你可能從未聽過的地方。那裡是地球上最偏遠的永久定居點，一座被稱為「崔斯坦達庫尼亞」的火山群島。歡迎來到地球的角落，我是熙熙。
+
+你有沒有想過，在我們這個被網路緊密相連的世界裡，真正的「遙遠」是什麼模樣？我們常常說，地球是一個村落，但崔斯坦達庫尼亞的存在，彷彿在提醒我們</description>
+      <pubDate>Sun, 27 Dec 2026 05:05:06 +0800</pubDate>
+      <guid>9c16cfbb4bf2aecb7c5ff0fd5629bfde</guid>
+      <link>https://solobuildtw.github.io/podcast/earth-corners/ep/166</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH4/EP166_%E5%B4%94%E6%96%AF%E5%9D%A6%E9%81%94%E5%BA%AB%E5%B0%BC%E4%BA%9E%EF%BC%8C%E4%B8%96%E7%95%8C%E6%9C%80%E9%81%99%E9%81%A0%E7%9A%84%E5%AD%A4%E5%B3%B6%E5%AE%B6%E5%9C%92.mp3" type="audio/mpeg" length="18771217"/>
+      <itunes:title>EP166 崔斯坦達庫尼亞，世界最遙遠的孤島家園</itunes:title>
+      <itunes:author>熙熙</itunes:author>
+      <itunes:duration>00:13:02</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>166</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>在南大西洋的狂風巨浪之中，有一個你可能從未聽過的地方。那裡是地球上最偏遠的永久定居點，一座被稱為「崔斯坦達庫尼亞」的火山群島。歡迎來到地球的角落，我是熙熙。
+
+你有沒有想過，在我們這個被網路緊密相連的世界裡，真正的「遙遠」是什麼模樣？我們常常說，地球是一個村落，但崔斯坦達庫尼亞的存在，彷彿在提醒我們</itunes:summary>
+      <itunes:subtitle>崔斯坦達庫尼亞，世界最遙遠的孤島家園</itunes:subtitle>
+      <itunes:keywords>旅遊,地理,冷門國家,文化,探索</itunes:keywords>
+      <content:encoded><![CDATA[在南大西洋的狂風巨浪之中，有一個你可能從未聽過的地方。那裡是地球上最偏遠的永久定居點，一座被稱為「崔斯坦達庫尼亞」的火山群島。歡迎來到地球的角落，我是熙熙。
+
+你有沒有想過，在我們這個被網路緊密相連的世界裡，真正的「遙遠」是什麼模樣？我們常常說，地球是一個村落，但崔斯坦達庫尼亞的存在，彷彿在提醒我們]]></content:encoded>
+    </item>
     <item>
       <title>EP162 在塔西利高原發生的故事：被遺忘的史前人類如何用岩壁訴說世界</title>
       <description>熙熙帶你走進阿爾及利亞的塔西利國家公園：一座藏在撒哈，在地球的某個遙遠角落，有一片廣袤無垠的金色海洋，那裡的空氣似乎凝結了時間，除了風與沙的低語，再沒有別的聲響。這裡是撒哈ラ...</description>
