@@ -7,7 +7,7 @@
     <description>深夜，一根蠟燭，一個故事。燭先生在黑暗中細語，帶你走進那些不能見光的怪談。</description>
     <copyright>© 2026 燭先生</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Tue, 28 Jul 2026 00:00:00 -0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 10:25:16 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/candlelight-stories/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>solobuildtw@gmail.com (燭先生)</managingEditor>
     <itunes:title>燭光怪譚</itunes:title>
@@ -31,6 +31,30 @@
     <itunes:category text="Fiction">
       <itunes:category text="Horror"/>
     </itunes:category>
+    <item>
+      <title>EP130 日本怪談：那縈繞在鄉間，身高八尺的白衣女子</title>
+      <description>請點上一根蠟燭。今晚，燭先生要跟你說一個故事。
+
+據說，你聽過那種聲音嗎？一種不屬於城市，也不屬於自然的聲音。它不是風聲，不是蟲鳴，更不是機械運轉的聲響。它是一種...很純粹，卻又讓人打從心底感到不安的聲音。今晚的故事，就從一個這樣的聲音開始。一個低沉，重複，像是從某個巨大之物的喉嚨深處，勉強擠出來</description>
+      <pubDate>Sat, 26 Dec 2026 10:25:16 +0800</pubDate>
+      <guid>ede11dca9b5d1efa45f83308043692f6</guid>
+      <link>https://solobuildtw.github.io/podcast/candlelight-stories/ep/130</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH5/EP130_%E6%97%A5%E6%9C%AC%E6%80%AA%E8%AB%87%EF%BC%9A%E9%82%A3%E7%B8%88%E7%B9%9E%E5%9C%A8%E9%84%89%E9%96%93%EF%BC%8C%E8%BA%AB%E9%AB%98%E5%85%AB%E5%B0%BA%E7%9A%84%E7%99%BD%E8%A1%A3%E5%A5%B3%E5%AD%90.mp3" type="audio/mpeg" length="16094816"/>
+      <itunes:title>EP130 日本怪談：那縈繞在鄉間，身高八尺的白衣女子</itunes:title>
+      <itunes:author>燭先生</itunes:author>
+      <itunes:duration>00:11:10</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>130</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>請點上一根蠟燭。今晚，燭先生要跟你說一個故事。
+
+據說，你聽過那種聲音嗎？一種不屬於城市，也不屬於自然的聲音。它不是風聲，不是蟲鳴，更不是機械運轉的聲響。它是一種...很純粹，卻又讓人打從心底感到不安的聲音。今晚的故事，就從一個這樣的聲音開始。一個低沉，重複，像是從某個巨大之物的喉嚨深處，勉強擠出來</itunes:summary>
+      <itunes:subtitle>日本怪談：那縈繞在鄉間，身高八尺的白衣女子</itunes:subtitle>
+      <itunes:keywords>鬼故事,怪談,靈異,深夜,台灣</itunes:keywords>
+      <content:encoded><![CDATA[請點上一根蠟燭。今晚，燭先生要跟你說一個故事。
+
+據說，你聽過那種聲音嗎？一種不屬於城市，也不屬於自然的聲音。它不是風聲，不是蟲鳴，更不是機械運轉的聲響。它是一種...很純粹，卻又讓人打從心底感到不安的聲音。今晚的故事，就從一個這樣的聲音開始。一個低沉，重複，像是從某個巨大之物的喉嚨深處，勉強擠出來]]></content:encoded>
+    </item>
     <item>
       <title>EP112 那部電梯，按下按鈕後就沒有人再回來過</title>
       <description>按照特定樓層順序按電梯，將來到達一個地圖上不存在的樓層。燭先生專述這張流傳已久的異世界電梯儀式。燭先生專述。</description>
