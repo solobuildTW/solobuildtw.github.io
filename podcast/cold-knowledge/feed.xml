@@ -7,7 +7,7 @@
     <description>你知道嗎？世界上有些知識冷到讓人噴飯！芸芸每集帶來一個你從沒想過會想知道的冷知識，三分鐘讓你多一個嚇到朋友的話題。</description>
     <copyright>© 2026 芸芸</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Sun, 27 Dec 2026 05:05:06 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 05:04:44 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/cold-knowledge/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>harvey36309@hotmail.com (芸芸)</managingEditor>
     <itunes:title>冷知識電波</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Education"/>
     </itunes:category>
+    <item>
+      <title>EP164 你知道嗎？氣泡紙原本是想貼在牆上的，結果失敗兩次才走紅</title>
+      <description>你知道嗎？你捏到停不下來的氣泡紙，竟然是失敗的壁紙！超扯的吧！這場從牆壁開始的災難發明，到底是怎麼變成我們包裹的守護神？這集故事保證讓你傻眼！</description>
+      <pubDate>Tue, 29 Dec 2026 05:04:44 +0800</pubDate>
+      <guid>5451b7338f2ed200ccbee5cbd418cfc7</guid>
+      <link>https://solobuildtw.github.io/podcast/cold-knowledge/ep/164</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH2/EP164_%E4%BD%A0%E7%9F%A5%E9%81%93%E5%97%8E%EF%BC%9F%E6%B0%A3%E6%B3%A1%E7%B4%99%E5%8E%9F%E6%9C%AC%E6%98%AF%E6%83%B3%E8%B2%BC%E5%9C%A8%E7%89%86%E4%B8%8A%E7%9A%84%EF%BC%8C%E7%B5%90%E6%9E%9C%E5%A4%B1%E6%95%97%E5%85%A9%E6%AC%A1%E6%89%8D%E8%B5%B0%E7%B4%85.mp3" type="audio/mpeg" length="14756929"/>
+      <itunes:title>EP164 你知道嗎？氣泡紙原本是想貼在牆上的，結果失敗兩次才走紅</itunes:title>
+      <itunes:author>芸芸</itunes:author>
+      <itunes:duration>00:10:14</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>164</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>你知道嗎？你捏到停不下來的氣泡紙，竟然是失敗的壁紙！超扯的吧！這場從牆壁開始的災難發明，到底是怎麼變成我們包裹的守護神？這集故事保證讓你傻眼！</itunes:summary>
+      <itunes:subtitle>你知道嗎？氣泡紙原本是想貼在牆上的，結果失敗兩次才走紅</itunes:subtitle>
+      <itunes:keywords>冷知識,趣聞,知識,台灣,繁體中文</itunes:keywords>
+      <content:encoded><![CDATA[你知道嗎？你捏到停不下來的氣泡紙，竟然是失敗的壁紙！超扯的吧！這場從牆壁開始的災難發明，到底是怎麼變成我們包裹的守護神？這集故事保證讓你傻眼！]]></content:encoded>
+    </item>
     <item>
       <title>EP163 你知道嗎？吃糖果假藥病竟然真的會好，這全是你的大腦在作妖</title>
       <description>超扯的！如果醫生給你一顆假藥，你的病竟然會自己好起來？這不只是心理作用喔！這集芸芸就要來聊聊人體最神奇的「安慰劑效應」，原來我們的大腦偷偷內建了一座超強藥廠，快點進來跟我一起傻眼！</description>
