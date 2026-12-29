@@ -7,7 +7,7 @@
     <description>每週科技生活新知。雨晴帶你輕鬆掌握 AI 工具、科技趨勢與日常科技應用，像跟科技圈朋友聊天，每集聊一個你馬上能用的科技新知。</description>
     <copyright>© 2026 雨晴</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 05:04:47 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:05:17 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/yuching-tech-daily/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>solobuildtw@gmail.com (雨晴)</managingEditor>
     <itunes:title>雨晴的科技日常</itunes:title>
@@ -29,6 +29,24 @@
       <link>https://solobuildtw.github.io/podcast/yuching-tech-daily/</link>
     </image>
     <itunes:category text="Technology"/>
+    <item>
+      <title>EP074 零邊際成本的魔法：為什麼你的下一個產品應該是數位的？</title>
+      <description>賣一杯咖啡要一杯的成本，但賣一份電子書給一萬個人，額外成本卻趨近於零？說真的，這就是數位產品最迷人的地方。</description>
+      <pubDate>Wed, 30 Dec 2026 05:05:17 +0800</pubDate>
+      <guid>f539ca574a526951d7c106a8ac7197b5</guid>
+      <link>https://solobuildtw.github.io/podcast/yuching-tech-daily/ep/074</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH1/EP074_%E9%9B%B6%E9%82%8A%E9%9A%9B%E6%88%90%E6%9C%AC%E7%9A%84%E9%AD%94%E6%B3%95%EF%BC%9A%E7%82%BA%E4%BB%80%E9%BA%BC%E4%BD%A0%E7%9A%84%E4%B8%8B%E4%B8%80%E5%80%8B%E7%94%A2%E5%93%81%E6%87%89%E8%A9%B2%E6%98%AF%E6%95%B8%E4%BD%8D%E7%9A%84%EF%BC%9F.mp3" type="audio/mpeg" length="11357666"/>
+      <itunes:title>EP074 零邊際成本的魔法：為什麼你的下一個產品應該是數位的？</itunes:title>
+      <itunes:author>雨晴</itunes:author>
+      <itunes:duration>00:07:53</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>74</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>賣一杯咖啡要一杯的成本，但賣一份電子書給一萬個人，額外成本卻趨近於零？說真的，這就是數位產品最迷人的地方。</itunes:summary>
+      <itunes:subtitle>零邊際成本的魔法：為什麼你的下一個產品應該是數位的？</itunes:subtitle>
+      <itunes:keywords>科技,AI,一人創業,工具,趨勢</itunes:keywords>
+      <content:encoded><![CDATA[賣一杯咖啡要一杯的成本，但賣一份電子書給一萬個人，額外成本卻趨近於零？說真的，這就是數位產品最迷人的地方。]]></content:encoded>
+    </item>
     <item>
       <title>EP072 AI 當你的隱形外包：是創業捷徑還是職涯陷阱？</title>
       <description>最近，許多自由工作者都在偷偷做一件事：把案子外包給 AI，自己潤飾一下就交件賺錢。這聽起來是不是超聰明？說真的，這招雖然能讓你效率翻倍，但也可能讓你不知不覺掉進職涯陷阱。</description>

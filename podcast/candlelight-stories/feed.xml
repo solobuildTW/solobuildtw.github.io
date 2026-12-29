@@ -7,7 +7,7 @@
     <description>深夜，一根蠟燭，一個故事。燭先生在黑暗中細語，帶你走進那些不能見光的怪談。</description>
     <copyright>© 2026 燭先生</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Mon, 28 Dec 2026 05:04:47 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:05:17 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/candlelight-stories/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>solobuildtw@gmail.com (燭先生)</managingEditor>
     <itunes:title>燭光怪譚</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Fiction">
       <itunes:category text="Horror"/>
     </itunes:category>
+    <item>
+      <title>EP138 影見村，一個地圖上不存在，卻有人進得去的村莊</title>
+      <description>有個村莊不在任何地圖上，在山裡偏離路線的人沿著黑色鵝卵石小徑，才可能抵達。村民和善微笑，卻沒有影子。在影見村，日落後別看他們的臉，熱情端上的飯菜也千萬別吃。走進去之後要怎麼離開，才是真正的謎。</description>
+      <pubDate>Wed, 30 Dec 2026 05:05:17 +0800</pubDate>
+      <guid>c6b755fbe36cff19d6ef5eb91a54ff08</guid>
+      <link>https://solobuildtw.github.io/podcast/candlelight-stories/ep/138</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH5/EP138_%E5%BD%B1%E8%A6%8B%E6%9D%91%EF%BC%8C%E4%B8%80%E5%80%8B%E5%9C%B0%E5%9C%96%E4%B8%8A%E4%B8%8D%E5%AD%98%E5%9C%A8%EF%BC%8C%E5%8D%BB%E6%9C%89%E4%BA%BA%E9%80%B2%E5%BE%97%E5%8E%BB%E7%9A%84%E6%9D%91%E8%8E%8A.mp3" type="audio/mpeg" length="15742476"/>
+      <itunes:title>EP138 影見村，一個地圖上不存在，卻有人進得去的村莊</itunes:title>
+      <itunes:author>燭先生</itunes:author>
+      <itunes:duration>00:10:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>138</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>有個村莊不在任何地圖上，在山裡偏離路線的人沿著黑色鵝卵石小徑，才可能抵達。村民和善微笑，卻沒有影子。在影見村，日落後別看他們的臉，熱情端上的飯菜也千萬別吃。走進去之後要怎麼離開，才是真正的謎。</itunes:summary>
+      <itunes:subtitle>影見村，一個地圖上不存在，卻有人進得去的村莊</itunes:subtitle>
+      <itunes:keywords>鬼故事,怪談,靈異,深夜,台灣</itunes:keywords>
+      <content:encoded><![CDATA[有個村莊不在任何地圖上，在山裡偏離路線的人沿著黑色鵝卵石小徑，才可能抵達。村民和善微笑，卻沒有影子。在影見村，日落後別看他們的臉，熱情端上的飯菜也千萬別吃。走進去之後要怎麼離開，才是真正的謎。]]></content:encoded>
+    </item>
     <item>
       <title>EP135 山裡傳來的低語不是風聲，魔神仔在玩一場沒有惡意的遊戲</title>
       <description>山中失蹤者尋回後身上滿是泥土與昆蟲，只記得被一雙大手抓走。燭先生講述魔神仔傳說多種版本，探尋禁忌背後的真相。</description>
