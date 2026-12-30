@@ -7,7 +7,7 @@
     <description>你知道嗎？世界上有些知識冷到讓人噴飯！芸芸每集帶來一個你從沒想過會想知道的冷知識，三分鐘讓你多一個嚇到朋友的話題。</description>
     <copyright>© 2026 芸芸</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 05:04:44 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:04:18 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/cold-knowledge/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>harvey36309@hotmail.com (芸芸)</managingEditor>
     <itunes:title>冷知識電波</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Education"/>
     </itunes:category>
+    <item>
+      <title>EP165 你知道嗎？你家植物一直在尖叫，只是頻率高到你聽不見</title>
+      <description>超扯的！你以為植物都安安靜靜的嗎？錯了！科學家發現，當植物口渴或受傷時，竟然會發出超高頻的「啵啵聲」來求救，只是我們人類聽不見而已！</description>
+      <pubDate>Thu, 31 Dec 2026 05:04:18 +0800</pubDate>
+      <guid>575877de63e2672782a6d36ce0b8e64a</guid>
+      <link>https://solobuildtw.github.io/podcast/cold-knowledge/ep/165</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH2/EP165_%E4%BD%A0%E7%9F%A5%E9%81%93%E5%97%8E%EF%BC%9F%E4%BD%A0%E5%AE%B6%E6%A4%8D%E7%89%A9%E4%B8%80%E7%9B%B4%E5%9C%A8%E5%B0%96%E5%8F%AB%EF%BC%8C%E5%8F%AA%E6%98%AF%E9%A0%BB%E7%8E%87%E9%AB%98%E5%88%B0%E4%BD%A0%E8%81%BD%E4%B8%8D%E8%A6%8B.mp3" type="audio/mpeg" length="14842192"/>
+      <itunes:title>EP165 你知道嗎？你家植物一直在尖叫，只是頻率高到你聽不見</itunes:title>
+      <itunes:author>芸芸</itunes:author>
+      <itunes:duration>00:10:18</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>165</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>超扯的！你以為植物都安安靜靜的嗎？錯了！科學家發現，當植物口渴或受傷時，竟然會發出超高頻的「啵啵聲」來求救，只是我們人類聽不見而已！</itunes:summary>
+      <itunes:subtitle>你知道嗎？你家植物一直在尖叫，只是頻率高到你聽不見</itunes:subtitle>
+      <itunes:keywords>冷知識,趣聞,知識,台灣,繁體中文</itunes:keywords>
+      <content:encoded><![CDATA[超扯的！你以為植物都安安靜靜的嗎？錯了！科學家發現，當植物口渴或受傷時，竟然會發出超高頻的「啵啵聲」來求救，只是我們人類聽不見而已！]]></content:encoded>
+    </item>
     <item>
       <title>EP164 你知道嗎？氣泡紙原本是想貼在牆上的，結果失敗兩次才走紅</title>
       <description>你知道嗎？你捏到停不下來的氣泡紙，竟然是失敗的壁紙！超扯的吧！這場從牆壁開始的災難發明，到底是怎麼變成我們包裹的守護神？這集故事保證讓你傻眼！</description>

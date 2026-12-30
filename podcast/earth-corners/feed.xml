@@ -7,7 +7,7 @@
     <description>地球上有些角落你一輩子不會去，但故事精彩到值得聽完。熙熙帶你走訪冷門國家、邊境小鎮與被遺忘的文明。</description>
     <copyright>© 2026 熙熙</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Tue, 29 Dec 2026 05:04:44 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 05:04:18 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/earth-corners/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>viviank889@gmail.com (熙熙)</managingEditor>
     <itunes:title>地球的角落</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Society &amp; Culture">
       <itunes:category text="Places &amp; Travel"/>
     </itunes:category>
+    <item>
+      <title>EP172 義大利塔沃拉拉島，世界上最小的王國與它的漁夫國王</title>
+      <description>義大利薩丁尼亞島東北角的蔚藍海岸邊，矗立著塔沃拉拉島。一位熱衷狩獵的國王，遇上划船出迎的漁夫兒子，一句玩笑話竟牽出世界最小的王國。島上長著金牙的山羊，又扮演什麼角色？</description>
+      <pubDate>Thu, 31 Dec 2026 05:04:18 +0800</pubDate>
+      <guid>715f42b4db00b5eca2869f1134113faa</guid>
+      <link>https://solobuildtw.github.io/podcast/earth-corners/ep/172</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH4/EP172_%E7%BE%A9%E5%A4%A7%E5%88%A9%E5%A1%94%E6%B2%83%E6%8B%89%E6%8B%89%E5%B3%B6%EF%BC%8C%E4%B8%96%E7%95%8C%E4%B8%8A%E6%9C%80%E5%B0%8F%E7%9A%84%E7%8E%8B%E5%9C%8B%E8%88%87%E5%AE%83%E7%9A%84%E6%BC%81%E5%A4%AB%E5%9C%8B%E7%8E%8B.mp3" type="audio/mpeg" length="17774385"/>
+      <itunes:title>EP172 義大利塔沃拉拉島，世界上最小的王國與它的漁夫國王</itunes:title>
+      <itunes:author>熙熙</itunes:author>
+      <itunes:duration>00:12:20</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>172</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>義大利薩丁尼亞島東北角的蔚藍海岸邊，矗立著塔沃拉拉島。一位熱衷狩獵的國王，遇上划船出迎的漁夫兒子，一句玩笑話竟牽出世界最小的王國。島上長著金牙的山羊，又扮演什麼角色？</itunes:summary>
+      <itunes:subtitle>義大利塔沃拉拉島，世界上最小的王國與它的漁夫國王</itunes:subtitle>
+      <itunes:keywords>旅遊,地理,冷門國家,文化,探索</itunes:keywords>
+      <content:encoded><![CDATA[義大利薩丁尼亞島東北角的蔚藍海岸邊，矗立著塔沃拉拉島。一位熱衷狩獵的國王，遇上划船出迎的漁夫兒子，一句玩笑話竟牽出世界最小的王國。島上長著金牙的山羊，又扮演什麼角色？]]></content:encoded>
+    </item>
     <item>
       <title>EP171 索科特拉島：龍血樹下的遺世孤島，地球最像外星的地方</title>
       <description>葉門的索科特拉島，被稱為地球上最像外星的地方。這裡有流出深紅樹脂的龍血樹、開著粉紅花朵的瓶子樹，還有靠口耳相傳的古老語言。當通往世界的大門打開，這一切留得住嗎？</description>
