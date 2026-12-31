@@ -5,9 +5,9 @@
     <link>https://solobuildtw.github.io/podcast/candlelight-stories/</link>
     <language>zh-tw</language>
     <description>深夜，一根蠟燭，一個故事。燭先生在黑暗中細語，帶你走進那些不能見光的怪談。</description>
-    <copyright>© 2026 燭先生</copyright>
+    <copyright>© 2027 燭先生</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Wed, 30 Dec 2026 05:05:17 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 05:04:29 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/candlelight-stories/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>solobuildtw@gmail.com (燭先生)</managingEditor>
     <itunes:title>燭光怪譚</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Fiction">
       <itunes:category text="Horror"/>
     </itunes:category>
+    <item>
+      <title>EP139 紅木衣櫃的六個規矩，以及那個打破規矩的家人</title>
+      <description>祖母留下的老房子裡，有一只暗紅色的紅木衣櫃。母親交給阿緯鑰匙，還有一張寫著六條規矩的泛黃紙條。他只當是老人的迷信，直到夜裡傳來指甲刮木板般的聲音。而紙條上的規矩，他還沒認真看完。</description>
+      <pubDate>Fri, 01 Jan 2027 05:04:29 +0800</pubDate>
+      <guid>644032a27b4d75c6baa351f602c63b76</guid>
+      <link>https://solobuildtw.github.io/podcast/candlelight-stories/ep/139</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH5/EP139_%E7%B4%85%E6%9C%A8%E8%A1%A3%E6%AB%83%E7%9A%84%E5%85%AD%E5%80%8B%E8%A6%8F%E7%9F%A9%EF%BC%8C%E4%BB%A5%E5%8F%8A%E9%82%A3%E5%80%8B%E6%89%93%E7%A0%B4%E8%A6%8F%E7%9F%A9%E7%9A%84%E5%AE%B6%E4%BA%BA.mp3" type="audio/mpeg" length="14298636"/>
+      <itunes:title>EP139 紅木衣櫃的六個規矩，以及那個打破規矩的家人</itunes:title>
+      <itunes:author>燭先生</itunes:author>
+      <itunes:duration>00:09:55</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>139</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>祖母留下的老房子裡，有一只暗紅色的紅木衣櫃。母親交給阿緯鑰匙，還有一張寫著六條規矩的泛黃紙條。他只當是老人的迷信，直到夜裡傳來指甲刮木板般的聲音。而紙條上的規矩，他還沒認真看完。</itunes:summary>
+      <itunes:subtitle>紅木衣櫃的六個規矩，以及那個打破規矩的家人</itunes:subtitle>
+      <itunes:keywords>鬼故事,怪談,靈異,深夜,台灣</itunes:keywords>
+      <content:encoded><![CDATA[祖母留下的老房子裡，有一只暗紅色的紅木衣櫃。母親交給阿緯鑰匙，還有一張寫著六條規矩的泛黃紙條。他只當是老人的迷信，直到夜裡傳來指甲刮木板般的聲音。而紙條上的規矩，他還沒認真看完。]]></content:encoded>
+    </item>
     <item>
       <title>EP138 影見村，一個地圖上不存在，卻有人進得去的村莊</title>
       <description>有個村莊不在任何地圖上，在山裡偏離路線的人沿著黑色鵝卵石小徑，才可能抵達。村民和善微笑，卻沒有影子。在影見村，日落後別看他們的臉，熱情端上的飯菜也千萬別吃。走進去之後要怎麼離開，才是真正的謎。</description>
