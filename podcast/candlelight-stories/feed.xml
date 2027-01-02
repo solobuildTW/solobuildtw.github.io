@@ -7,7 +7,7 @@
     <description>深夜，一根蠟燭，一個故事。燭先生在黑暗中細語，帶你走進那些不能見光的怪談。</description>
     <copyright>© 2027 燭先生</copyright>
     <generator>SoloBuildTW Podcast RSS Generator v2</generator>
-    <lastBuildDate>Fri, 01 Jan 2027 05:04:29 +0800</lastBuildDate>
+    <lastBuildDate>Sun, 03 Jan 2027 05:04:35 +0800</lastBuildDate>
     <atom:link href="https://solobuildtw.github.io/podcast/candlelight-stories/feed.xml" rel="self" type="application/rss+xml"/>
     <managingEditor>solobuildtw@gmail.com (燭先生)</managingEditor>
     <itunes:title>燭光怪譚</itunes:title>
@@ -31,6 +31,24 @@
     <itunes:category text="Fiction">
       <itunes:category text="Horror"/>
     </itunes:category>
+    <item>
+      <title>EP212 那幅會帶來火災，掛滿了詛咒的哭泣男孩肖像畫</title>
+      <description>一幅流淚男孩的複製畫，曾掛在英國許多普通人家的客廳。直到有消防員發現，屋裡燒得焦黑，這幅畫卻完好無損，而且不只一次。人們開始害怕，掛著它遲早會起火。</description>
+      <pubDate>Sun, 03 Jan 2027 05:04:35 +0800</pubDate>
+      <guid>12df87397875e6fa5d22ed39ec4743b9</guid>
+      <link>https://solobuildtw.github.io/podcast/candlelight-stories/ep/212</link>
+      <enclosure url="https://podcast-cdn.pick-tw.com/audio/CH5/EP212_%E9%82%A3%E5%B9%85%E6%9C%83%E5%B8%B6%E4%BE%86%E7%81%AB%E7%81%BD%EF%BC%8C%E6%8E%9B%E6%BB%BF%E4%BA%86%E8%A9%9B%E5%92%92%E7%9A%84%E5%93%AD%E6%B3%A3%E7%94%B7%E5%AD%A9%E8%82%96%E5%83%8F%E7%95%AB.mp3" type="audio/mpeg" length="16217069"/>
+      <itunes:title>EP212 那幅會帶來火災，掛滿了詛咒的哭泣男孩肖像畫</itunes:title>
+      <itunes:author>燭先生</itunes:author>
+      <itunes:duration>00:11:15</itunes:duration>
+      <itunes:explicit>no</itunes:explicit>
+      <itunes:episode>212</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:summary>一幅流淚男孩的複製畫，曾掛在英國許多普通人家的客廳。直到有消防員發現，屋裡燒得焦黑，這幅畫卻完好無損，而且不只一次。人們開始害怕，掛著它遲早會起火。</itunes:summary>
+      <itunes:subtitle>那幅會帶來火災，掛滿了詛咒的哭泣男孩肖像畫</itunes:subtitle>
+      <itunes:keywords>鬼故事,怪談,靈異,深夜,台灣</itunes:keywords>
+      <content:encoded><![CDATA[一幅流淚男孩的複製畫，曾掛在英國許多普通人家的客廳。直到有消防員發現，屋裡燒得焦黑，這幅畫卻完好無損，而且不只一次。人們開始害怕，掛著它遲早會起火。]]></content:encoded>
+    </item>
     <item>
       <title>EP139 紅木衣櫃的六個規矩，以及那個打破規矩的家人</title>
       <description>祖母留下的老房子裡，有一只暗紅色的紅木衣櫃。母親交給阿緯鑰匙，還有一張寫著六條規矩的泛黃紙條。他只當是老人的迷信，直到夜裡傳來指甲刮木板般的聲音。而紙條上的規矩，他還沒認真看完。</description>
